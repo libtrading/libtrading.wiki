@@ -1,6 +1,6 @@
-Exchange              | Market Data   | Order Entry |
-----------------------|---------------|-------------|
-Moscow Exchange       | FAST/FIX      | FIX         |
+Exchange              | Market Data   | Order Entry | Status
+----------------------|---------------|-------------|------------
+Moscow Exchange       | FAST/FIX      | FIX         | Certified
 BATS BZX Exchange     | PITCH         | BOE, FIX    |
 IEX                   |               | FIX         |
 London Stock Exchange | ITCH          |             |
